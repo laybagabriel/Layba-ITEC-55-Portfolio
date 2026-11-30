@@ -1,0 +1,45 @@
+/* theme */
+:root {
+    --text: #f4f4f5;
+    --muted: #c4c4cc;
+    --subtle: #8b8b96;
+    --accent: #60a5fa;
+    --accent-strong: #2563eb;
+    --accent-soft: rgba(96, 165, 250, 0.14);
+    --card-bg: rgba(12, 12, 16, 0.74);
+    --card-border: rgba(255, 255, 255, 0.10);
+    --card-border-hover: rgba(96, 165, 250, 0.55);
+    --radius: 16px;
+    --max-width: 1120px;
+    --header-h: 68px;
+    color-scheme: dark;
+}
+
+/* base */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-h) + 24px);
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.65;
+    background-color: #0b0b0d;
+    /* dark tint so the base can be visible*/
+    background-image:
+        linear-gradient(180deg, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.75)),
+        url("mainbackground.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+}
