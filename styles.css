@@ -541,3 +541,21 @@ a.project-card h3::after {
     padding: 0;
     overflow: hidden;
 }
+/* === Footer === */
+.site-footer {
+    background: rgba(6, 6, 8, 0.88);
+    border-top: 1px solid var(--card-border);
+    text-align: center;
+    padding: 28px 24px;
+    color: var(--subtle);
+    font-size: 0.9rem;
+}
+
+.site-footer p {
+    margin: 2px 0;
+}
+
+.footer-title {
+    color: var(--text);
+    font-weight: 600;
+}
