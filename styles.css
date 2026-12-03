@@ -633,3 +633,9 @@ a.project-card h3::after {
         background-attachment: scroll;
     }
 }
+/* para po mapakita ung buong vid na hindi cropped */
+video.project-hero-img {
+    display: block;
+    object-fit: contain;
+    background: #000;
+}
