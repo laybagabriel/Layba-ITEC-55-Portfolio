@@ -21,3 +21,20 @@ links.querySelectorAll("a").forEach((link) =>
         toggle.setAttribute("aria-expanded", "false");
     })
 );
+// fade effect on sections as they scroll
+const sections = document.querySelectorAll(".section");
+sections.forEach((s) => s.classList.add("reveal"));
+
+const observer = new IntersectionObserver(
+    (entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    },
+    { threshold: 0.12 }
+);
+
+sections.forEach((s) => observer.observe(s));
