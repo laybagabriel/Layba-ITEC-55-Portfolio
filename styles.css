@@ -575,3 +575,61 @@ a.project-card h3::after {
     html { scroll-behavior: auto; }
     .reveal { opacity: 1; transform: none; transition: none; }
 }
+/* = for tablets and phones = */
+@media (max-width: 880px) {
+    .layout {
+        grid-template-columns: 1fr;
+        padding-block: 24px 48px;
+    }
+
+    .profile {
+        position: static;
+        max-width: 440px;
+        width: 100%;
+        margin-inline: auto;
+    }
+}
+
+@media (max-width: 640px) {
+    .nav-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: var(--header-h);
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0;
+        padding: 8px 12px 12px;
+        background: rgba(6, 6, 8, 0.96);
+        border-bottom: 1px solid var(--card-border);
+        display: none;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 12px 14px;
+    }
+
+    .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .intro {
+        padding: 28px 22px 30px;
+    }
+
+    .section {
+        margin-top: 48px;
+    }
+    
+    /* fix bugs sa mga browser na bawal fixed backgrounds at zinozoom nalang */
+    body {
+        background-attachment: scroll;
+    }
+}
