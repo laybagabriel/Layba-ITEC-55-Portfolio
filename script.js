@@ -38,3 +38,20 @@ const observer = new IntersectionObserver(
 );
 
 sections.forEach((s) => observer.observe(s));
+// highlight the menu link for the section currently on screen
+const navLinks = links.querySelectorAll("a");
+
+function updateActiveLink() {
+    let current = "";
+    sections.forEach((section) => {
+        if (section.getBoundingClientRect().top <= window.innerHeight * 0.4) {
+            current = section.id;
+        }
+    });
+    navLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + current);
+    });
+}
+
+window.addEventListener("scroll", updateActiveLink, { passive: true });
+updateActiveLink();
